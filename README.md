@@ -4,8 +4,8 @@
 Email Me 👉 ✉️ **jahidalam2610@gmail.com** For Project or Anything Else. 😊😊
 
 - 😄 **Pronouns:** He/His/Him
-- 🔭 **I’m currently working on:** 🔭 Currently working on AWS Cloud & Data Analytics projects.
-- 🌱 **I’m currently learning:** Currently learning Data Analytics and exploring Cloud Technologies
+- 🔭 **I’m currently working on:** 🔭 AWS Cloud & Data Analytics projects.
+- 🌱 **I’m currently learning:** Data Analytics and exploring Cloud Technologies
 - 📫 **How to reach me:** jahidalam2610@gmail.com
 - ⚡ **Fun fact:** I enjoy turning data into insights and ideas into projects.
 ## 🌐 Socials:
