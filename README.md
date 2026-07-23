@@ -134,8 +134,6 @@ Validated foundational knowledge of:
 
 ## 📊 GitHub Activity
 
-## 📊 GitHub Activity
-
 <p align="center">
   <img 
     src="https://github-stats-extended.vercel.app/api?username=jahid2600&show_icons=true&theme=transparent&hide_border=true" 
