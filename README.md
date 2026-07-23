@@ -12,7 +12,7 @@ I build practical cloud solutions using AWS, serverless technologies and CI/CD a
   <a href="https://jahidalam.cloud">
     <img src="https://img.shields.io/badge/Portfolio-Visit_Website-orange?style=for-the-badge&logo=amazonaws" alt="Portfolio">
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/md-jahid-alam-892201245/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn">
   </a>
   <a href="mailto:jahidalam2610@gmail.com">
@@ -147,7 +147,7 @@ Validated foundational knowledge of:
 ## 🤝 Connect With Me
 
 * 🌐 Portfolio: [jahidalam.cloud](https://jahidalam.cloud)
-* 💼 LinkedIn: [Connect with me](YOUR_LINKEDIN_URL)
+* 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/md-jahid-alam-892201245/)
 * 📧 Email: [jahidalam2610@gmail.com](mailto:jahidalam2610@gmail.com)
 
 <p align="center">
