@@ -134,13 +134,24 @@ Validated foundational knowledge of:
 
 ## 📊 GitHub Activity
 
+## 📊 GitHub Activity
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=jahid2600&show_icons=true&hide_border=true" alt="Jahid's GitHub Statistics">
+  <img 
+    src="https://github-stats-extended.vercel.app/api?username=jahid2600&show_icons=true&theme=transparent&hide_border=true" 
+    alt="Md Jahid Alam's GitHub Statistics"
+    height="170"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jahid2600&layout=compact&hide_border=true" alt="Most Used Languages">
+  <img 
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=jahid2600&layout=compact&theme=transparent&hide_border=true" 
+    alt="Md Jahid Alam's Most Used Languages"
+    height="170"
+  />
 </p>
+
 
 ---
 
